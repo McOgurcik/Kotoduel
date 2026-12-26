@@ -3,9 +3,11 @@
 Пошаговые дуэли котов для Windows и Android. Играйте с друзьями в лобби до 12 участников или тренируйтесь с ботами.
 
 <!-- downloads -->
-## Скачать игру
+## Скачать 0.1.15 · предварительная версия
 
-[Все версии для Windows и Android](https://github.com/McOgurcik/Kotoduel/releases)
+**[Windows x64 · ZIP](https://github.com/McOgurcik/Kotoduel/releases/download/v0.1.15/Kotoduel-0.1.15-Windows-x64.zip)**  |  **[Android · APK](https://github.com/McOgurcik/Kotoduel/releases/download/v0.1.15/Kotoduel-0.1.15.apk)**
+
+[Что изменилось](https://github.com/McOgurcik/Kotoduel/releases/tag/v0.1.15) · [Все версии](https://github.com/McOgurcik/Kotoduel/releases)
 <!-- /downloads -->
 
 ### Windows x64
