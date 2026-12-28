@@ -3,17 +3,17 @@
 Пошаговые дуэли котов для Windows и Android. Играйте с друзьями в лобби до 12 участников или тренируйтесь с ботами.
 
 <!-- downloads -->
-## Скачать 0.1.20 · предварительная версия
+## Скачать 0.1.22 · предварительная версия
 
-**[Windows x64 · ZIP](https://github.com/McOgurcik/Kotoduel/releases/download/v0.1.20/Kotoduel-0.1.20-Windows-x64.zip)**  |  **[Android · APK](https://github.com/McOgurcik/Kotoduel/releases/download/v0.1.20/Kotoduel-0.1.20.apk)**
+**[Windows x64 · ZIP](https://github.com/McOgurcik/Kotoduel/releases/download/v0.1.22/Kotoduel-0.1.22-Windows-x64.zip)**  |  **[Android · APK](https://github.com/McOgurcik/Kotoduel/releases/download/v0.1.22/Kotoduel-0.1.22.apk)**
 
-[Что изменилось](https://github.com/McOgurcik/Kotoduel/releases/tag/v0.1.20) · [Все версии](https://github.com/McOgurcik/Kotoduel/releases)
+[Что изменилось](https://github.com/McOgurcik/Kotoduel/releases/tag/v0.1.22) · [Все версии](https://github.com/McOgurcik/Kotoduel/releases)
 <!-- /downloads -->
 
 ### Windows x64
 
 1. Скачайте ZIP и распакуйте папку `Kotoduel` целиком.
-2. Запустите `PencilDuel.exe`. Оставьте рядом с ним файлы `PencilDuel.pck` и `pencil-session-cache.exe`.
+2. Запустите `Kotoduel.exe`. Оставьте рядом с ним файлы `Kotoduel.pck` и `pencil-session-cache.exe`.
 3. При обновлении распакуйте новую версию в отдельную папку, чтобы не смешать файлы двух выпусков.
 
 ### Android
